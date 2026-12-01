@@ -1,0 +1,230 @@
+{
+ "captured": "2026-12-01, live InvokeHarness, us.amazon.nova-2-lite-v1:0, caller: What time does bus R7 leave?",
+ "events": [
+  {
+   "messageStart": {
+    "role": "assistant"
+   }
+  },
+  {
+   "contentBlockStart": {
+    "contentBlockIndex": 0,
+    "start": {
+     "toolUse": {
+      "toolUseId": "tooluse_2V7vhqgc5lMTbyN0fTVhak",
+      "name": "frontdesk___bus_timetable"
+     }
+    }
+   }
+  },
+  {
+   "contentBlockDelta": {
+    "contentBlockIndex": 0,
+    "delta": {
+     "toolUse": {
+      "input": "{\"call_id\":\"call-25645755-9f92-4c6e-ade0-cb464e232f95\",\"route\":\"R7\"}"
+     }
+    }
+   }
+  },
+  {
+   "contentBlockStop": {
+    "contentBlockIndex": 0
+   }
+  },
+  {
+   "messageStop": {
+    "stopReason": "tool_use"
+   }
+  },
+  {
+   "metadata": {
+    "usage": {
+     "inputTokens": 2729,
+     "outputTokens": 66,
+     "totalTokens": 2795
+    },
+    "metrics": {
+     "latencyMs": 642
+    }
+   }
+  },
+  {
+   "hookEvent": {
+    "hookEventId": "2bf1b4ad-5ae1-49cf-ba41-2554dc25b52a",
+    "name": "guard_tool_calls",
+    "type": "before_tool_call",
+    "decision": "allow"
+   }
+  },
+  {
+   "messageStart": {
+    "role": "user"
+   }
+  },
+  {
+   "contentBlockStart": {
+    "contentBlockIndex": 0,
+    "start": {
+     "toolResult": {
+      "toolUseId": "tooluse_2V7vhqgc5lMTbyN0fTVhak",
+      "status": "success"
+     }
+    }
+   }
+  },
+  {
+   "contentBlockDelta": {
+    "contentBlockIndex": 0,
+    "delta": {
+     "toolResult": [
+      {
+       "text": "{\"route\":\"R7\",\"departs_school\":\"15:30\",\"stops\":[\"Velachery Main Rd\",\"Taramani Link Rd\",\"Perungudi Lake View\"],\"note\":\"Public timetable. I can't say which children ride a route.\"}"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "contentBlockStop": {
+    "contentBlockIndex": 0
+   }
+  },
+  {
+   "messageStop": {
+    "stopReason": "tool_result"
+   }
+  },
+  {
+   "messageStart": {
+    "role": "assistant"
+   }
+  },
+  {
+   "contentBlockDelta": {
+    "contentBlockIndex": 0,
+    "delta": {
+     "text": "The"
+    }
+   }
+  },
+  {
+   "contentBlockDelta": {
+    "contentBlockIndex": 0,
+    "delta": {
+     "text": " R"
+    }
+   }
+  },
+  {
+   "contentBlockDelta": {
+    "contentBlockIndex": 0,
+    "delta": {
+     "text": "7 bus departs"
+    }
+   }
+  },
+  {
+   "contentBlockDelta": {
+    "contentBlockIndex": 0,
+    "delta": {
+     "text": " the"
+    }
+   }
+  },
+  {
+   "contentBlockDelta": {
+    "contentBlockIndex": 0,
+    "delta": {
+     "text": " school at 3"
+    }
+   }
+  },
+  {
+   "contentBlockDelta": {
+    "contentBlockIndex": 0,
+    "delta": {
+     "text": ":30 PM"
+    }
+   }
+  },
+  {
+   "contentBlockDelta": {
+    "contentBlockIndex": 0,
+    "delta": {
+     "text": " and stops"
+    }
+   }
+  },
+  {
+   "contentBlockDelta": {
+    "contentBlockIndex": 0,
+    "delta": {
+     "text": " at Vel"
+    }
+   }
+  },
+  {
+   "contentBlockDelta": {
+    "contentBlockIndex": 0,
+    "delta": {
+     "text": "achery Main Rd, Tar"
+    }
+   }
+  },
+  {
+   "contentBlockDelta": {
+    "contentBlockIndex": 0,
+    "delta": {
+     "text": "amani"
+    }
+   }
+  },
+  {
+   "contentBlockDelta": {
+    "contentBlockIndex": 0,
+    "delta": {
+     "text": " Link Rd, and"
+    }
+   }
+  },
+  {
+   "contentBlockDelta": {
+    "contentBlockIndex": 0,
+    "delta": {
+     "text": " Perungudi Lake View."
+    }
+   }
+  },
+  {
+   "contentBlockStop": {
+    "contentBlockIndex": 0
+   }
+  },
+  {
+   "messageStop": {
+    "stopReason": "end_turn"
+   }
+  },
+  {
+   "metadata": {
+    "usage": {
+     "inputTokens": 2874,
+     "outputTokens": 34,
+     "totalTokens": 2908
+    },
+    "metrics": {
+     "latencyMs": 745
+    }
+   }
+  },
+  {
+   "hookEvent": {
+    "hookEventId": "fdd05e44-6ebf-4baf-b86f-bf65a9d054a0",
+    "name": "audit_invocation",
+    "type": "after_invocation",
+    "decision": "allow"
+   }
+  }
+ ]
+}

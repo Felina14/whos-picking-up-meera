@@ -1,0 +1,3 @@
+-r requirements.txt
+pytest>=8          # offline tests (tests/test_offline.py)
+moto[dynamodb]>=5  # fakes DynamoDB for the offline tests

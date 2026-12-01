@@ -1,0 +1,3 @@
+boto3>=1.44.15
+botocore>=1.44.15
+strands-agents[bidi]>=1.68.0   # voice line only (Python 3.12+), brings Nova Sonic + PyAudio I/O
